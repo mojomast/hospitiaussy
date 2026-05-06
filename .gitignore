@@ -1,0 +1,14 @@
+# Go build artifacts
+/hospitia
+/hospitiaussy
+*.test
+coverage.out
+
+# Local state
+.built
+.failed
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
